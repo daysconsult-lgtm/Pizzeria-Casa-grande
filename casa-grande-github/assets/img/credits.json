@@ -1,0 +1,88 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f105855606-500.jpg",
+   "files": [
+    "photo-f105855606-500.jpg"
+   ],
+   "id": "f105855606",
+   "alt": "Neapolitan pizza in Fort Lauderdale, Florida",
+   "by": "Gatorfan252525",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Neapolitan_pizza_in_Fort_Lauderdale,_Florida.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f29093071-960.jpg",
+   "files": [
+    "photo-f29093071-500.jpg",
+    "photo-f29093071-960.jpg"
+   ],
+   "id": "f29093071",
+   "alt": "Margherita Originale",
+   "by": "Mario56",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Margherita_Originale.JPG",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f159446387-960.jpg",
+   "files": [
+    "photo-f159446387-500.jpg",
+    "photo-f159446387-960.jpg"
+   ],
+   "id": "f159446387",
+   "alt": "Pizza Napoletana Contemporanea",
+   "by": "CDibisceglia",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pizza_Napoletana_Contemporanea.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f54313481.jpg",
+   "files": [
+    "photo-f54313481-500.jpg",
+    "photo-f54313481-960.jpg",
+    "photo-f54313481.jpg"
+   ],
+   "id": "f54313481",
+   "alt": "Pizza (17449073552)",
+   "by": "N i c o l a from Fiumicino (Rome), Italy",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pizza_(17449073552).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f94945136-960.jpg",
+   "files": [
+    "photo-f94945136-500.jpg",
+    "photo-f94945136-960.jpg"
+   ],
+   "id": "f94945136",
+   "alt": "Pizza basil",
+   "by": "jeffreyw",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pizza_basil.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f79703781-500.jpg",
+   "files": [
+    "photo-f79703781-500.jpg"
+   ],
+   "id": "f79703781",
+   "alt": "Pizza with mushrooms and cheese",
+   "by": "LEi - DESIGN",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Pizza_with_mushrooms_and_cheese.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}

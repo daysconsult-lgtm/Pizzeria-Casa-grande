@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pizzeria Casa Grande, Jette</title>
+<meta name="description" content="Pizzeria de quartier boulevard de Smet de Naeyer à Jette. Pizzas cuites au feu de bois. Sur place, à emporter ou en livraison. 34 pizzas, pâtes et plus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --tomato:#B41E40; --tomato-2:#8C1530; --basil:#2C6C5A; --basil-2:#22574A;
+  --cream:#FFF6E8; --ink:#1E1A17; --muted:#6B605A; --line:#EADCC8; --sun:#FFD58A;
+  --display:'Bricolage Grotesque',system-ui,sans-serif; --sans:'Inter',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--cream);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--tomato);text-underline-offset:4px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--basil);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.draft{background:#FFD34D;color:#1A1A1A;font-size:13px;font-weight:600;text-align:center;padding:8px 16px}
+
+/* ---------- En-tête ---------- */
+header.top{background:var(--cream);position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:var(--tomato)}
+.brand-mark{width:48px;height:auto;flex:none;overflow:visible}
+.brand-mark .slice{transform-box:fill-box;transform-origin:50% 100%;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.brand:hover .brand-mark .slice{transform:translateY(-10%) rotate(-7deg)}
+.brand-name{display:flex;flex-direction:column;line-height:1}
+.brand-name small{font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--basil);margin-bottom:4px}
+.brand-name b{font-family:var(--display);font-weight:800;font-size:25px;letter-spacing:-.02em;white-space:nowrap}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.links{display:flex;align-items:center;gap:8px 24px;flex-wrap:wrap;font-weight:600;font-size:16px}
+.links a{color:var(--ink);text-decoration:none;padding:8px 0;background:linear-gradient(var(--tomato),var(--tomato)) 0 100%/0 3px no-repeat;transition:background-size .35s ease}
+.links a:hover{background-size:100% 3px}
+.links a.btn-basil{background:var(--basil);color:#fff;padding:10px 18px}
+.links a.btn-basil:hover{background:var(--basil-2)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:17px;text-decoration:none;padding:15px 26px;border-radius:12px;transition:transform .2s ease,background .2s ease,color .2s ease}
+.btn-white{background:#fff;color:var(--tomato)}
+.btn-white:hover{transform:translateY(-3px) rotate(-1deg)}
+.btn-basil{background:var(--basil);color:#fff}
+.btn-basil:hover{background:var(--basil-2);transform:translateY(-3px) rotate(1deg)}
+.btn:active{transform:scale(.97)}
+
+/* ---------- Héros : typographie géante + sceau qui tourne ---------- */
+.hero{background:radial-gradient(circle at 50% 42%,#CC3560 0%,#B41E40 42%,#8C1530 100%);color:#fff;position:relative;overflow:hidden;padding:80px 24px 96px;text-align:center}
+.stage{position:relative;width:min(500px,84vw);aspect-ratio:1;margin:0 auto 48px;display:grid;place-items:center}
+.stage::before{content:"";position:absolute;inset:4%;border-radius:50%;background:radial-gradient(circle,rgba(40,136,104,.75) 0%,rgba(40,136,104,0) 66%);animation:glow 4s ease-in-out infinite alternate;z-index:0}
+@keyframes glow{from{transform:scale(.9);opacity:.55}to{transform:scale(1.07);opacity:1}}
+.ring{position:absolute;inset:-9%;animation:spin 28s linear infinite;z-index:1}
+.ring svg{width:100%;height:100%;display:block}
+.plate{position:relative;z-index:2;width:72%;aspect-ratio:1;border-radius:50%;background:var(--cream);display:grid;place-items:center;box-shadow:0 30px 60px rgba(60,0,15,.35),0 0 0 10px rgba(255,246,232,.22);animation:pop 1s cubic-bezier(.2,.8,.2,1) both;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.plate img{width:80%;height:auto;mix-blend-mode:multiply;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.plate:hover{transform:rotate(-3deg) scale(1.03)}
+.plate:hover img{transform:scale(1.04)}
+@keyframes pop{from{opacity:0;transform:scale(.6) rotate(-10deg)}to{opacity:1;transform:none}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero .lede{font-size:clamp(18px,2.2vw,22px);max-width:48ch;margin:0 auto 32px;font-weight:500}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+
+/* Bandeau défilant */
+.strip{background:var(--basil);color:#fff;font-family:var(--display);font-weight:700;font-size:20px;padding:16px 0;overflow:hidden;white-space:nowrap}
+.strip .track{display:inline-flex;animation:marq 26s linear infinite}
+.strip span{padding-right:28px}
+.strip:hover .track{animation-play-state:paused}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+section.block{padding:96px 0}
+section.block h2{margin:0 0 12px;font-family:var(--display);font-weight:800;font-size:clamp(44px,6vw,80px);line-height:.95;letter-spacing:-.03em;color:var(--tomato)}
+.intro{font-size:19px;color:var(--muted);max-width:52ch;margin:0 0 44px}
+
+/* ---------- Pizzas : cartes qui se remplissent de rouge ---------- */
+.pizzas{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pizza{position:relative;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:8px;color:var(--ink);isolation:isolate;transition:color .35s ease,border-color .35s ease,transform .3s ease}
+.pizza::before{content:"";position:absolute;inset:0;background:var(--tomato);transform:scaleY(0);transform-origin:bottom;transition:transform .45s cubic-bezier(.2,.8,.2,1);z-index:-1}
+.pizza:hover{color:#fff;border-color:var(--tomato);transform:translateY(-3px)}
+.pizza:hover::before{transform:scaleY(1)}
+.pizza:hover p{color:#FFE7DA}
+.pizza:hover .price{color:var(--sun)}
+.pizza .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.pizza h3{margin:0;font-family:var(--display);font-weight:800;font-size:24px;letter-spacing:-.02em}
+.pizza .price{font-family:var(--display);font-weight:800;font-size:22px;color:var(--tomato);white-space:nowrap;transition:color .35s}
+.pizza p{margin:0;font-size:15px;color:var(--muted);transition:color .35s}
+.pizza.hot{background:var(--basil);border-color:var(--basil);color:#fff}
+.pizza.hot p{color:#DDE8D9}
+.pizza.hot .price{color:var(--sun)}
+.pizza.hot::before{background:var(--basil-2)}
+.pizza.hot:hover{border-color:var(--basil-2)}
+.pizza.hot:hover .price{color:var(--sun)}
+.pizzas-more{margin-top:28px;font-size:15px;color:var(--muted)}
+
+/* ---------- Pâtes et partage ---------- */
+.band{background:var(--basil);color:#fff}
+section.band h2{color:var(--cream);text-shadow:0 2px 18px rgba(0,0,0,.18)}
+.band .intro{color:#DDE8D9}
+.lists{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.lists h3{font-family:var(--display);font-weight:800;font-size:30px;margin:0 0 16px}
+.lists ul{list-style:none;margin:0;padding:0}
+.lists li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.22);font-size:17px;transition:padding-left .3s ease}
+.lists li:hover{padding-left:10px}
+.lists li b{white-space:nowrap;font-variant-numeric:tabular-nums}
+
+/* ---------- Horaires ---------- */
+.hours .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.hours-table{background:#fff;border-radius:20px;padding:32px;border:1px solid var(--line)}
+.hours-table dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:16px 24px;font-size:18px}
+.hours-table dt{font-weight:700}
+.hours-table dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+.hours-table .closed dd,.hours-table .closed dt{color:var(--tomato)}
+.note{font-size:15px;color:var(--muted);margin-top:20px}
+
+/* ---------- Commande ---------- */
+.order{background:var(--sun)}
+.order .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.order .big{font-family:var(--display);font-weight:800;font-size:clamp(56px,8vw,118px);line-height:.88;letter-spacing:-.04em;color:var(--tomato);margin:0}
+.order .call{font-family:var(--display);font-weight:800;font-size:clamp(36px,5vw,64px);color:var(--ink);text-decoration:none;display:inline-block;margin-top:24px;transition:color .2s,letter-spacing .3s ease}
+.order .call:hover{color:var(--tomato);letter-spacing:-.01em}
+.options{display:grid;gap:12px}
+.reviews{display:flex;gap:16px;margin:0 0 24px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.reviews::-webkit-scrollbar{display:none}
+.reviews .review{flex:0 0 calc((100% - 32px)/3);scroll-snap-align:start}
+.reviews-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.reviews-nav{display:flex;gap:10px}
+.reviews-nav button{width:52px;height:52px;border-radius:50%;border:2px solid var(--basil);background:transparent;color:var(--basil);font-size:22px;cursor:pointer;transition:background .2s,color .2s,opacity .2s}
+.reviews-nav button:hover:not(:disabled){background:var(--basil);color:#fff}
+.reviews-nav button:disabled{opacity:.3;cursor:default}
+.review{margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}
+.review .stars{color:#E8A21A;font-size:20px;letter-spacing:2px}
+.review blockquote{margin:14px 0 18px;font-size:19px;line-height:1.45}
+.review figcaption{font-size:14px;color:var(--muted)}
+@media (max-width:920px){.reviews .review{flex-basis:85%}}
+.option{background:#fff;border-radius:16px;padding:22px 24px;font-size:18px;font-weight:600;transition:transform .25s ease,box-shadow .25s ease}
+.option:hover{transform:translateX(6px);box-shadow:-6px 6px 0 var(--tomato)}
+
+footer{background:var(--ink);color:#F3E9D8;padding:48px 0 40px;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;align-items:center}
+footer .brand{color:#fff;font-family:var(--display);font-weight:800;font-size:24px;letter-spacing:-.02em}
+
+/* Photo qui suit la souris sur la carte */
+.peek{position:fixed;left:0;top:0;width:260px;aspect-ratio:4/5;border-radius:18px;overflow:hidden;pointer-events:none;z-index:15;opacity:0;transform:translate3d(-50%,-50%,0) scale(.85) rotate(-4deg);transition:opacity .3s ease,transform .45s cubic-bezier(.16,1,.3,1);box-shadow:0 30px 60px rgba(40,10,10,.3)}
+.peek.on{opacity:1;transform:translate3d(-50%,-50%,0) scale(1) rotate(-4deg)}
+.peek img{width:100%;height:100%;object-fit:cover;display:block}
+@media (hover:none),(pointer:coarse){.peek{top:50%!important;left:50%!important;width:min(70vw,300px)}}
+.credits{flex-basis:100%;font-size:12px;opacity:.75;margin:8px 0 0}
+.credits a{color:inherit}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .hero h1 span>b{transform:none}
+  html{scroll-behavior:auto}
+}
+@media (max-width:920px){
+  .pizzas{grid-template-columns:1fr 1fr}
+  .hours .wrap,.lists,.order .wrap{grid-template-columns:1fr;gap:40px}
+}
+@media (max-width:600px){
+  .brand-mark{width:40px}
+  .brand-name b{font-size:21px}
+  .brand-name small{font-size:10px}
+  .pizzas{grid-template-columns:1fr}
+  .wrap{padding:0 18px}
+  .btn{width:100%}
+  .links a{padding:6px 0}
+  .hero{padding:56px 18px 72px}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Pizzeria",
+  "name": "Pizzeria Casa Grande",
+  "servesCuisine": "Italian",
+  "telephone": "+32 2 305 34 69",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Boulevard de Smet de Naeyer 462",
+    "postalCode": "1090",
+    "addressLocality": "Jette",
+    "addressCountry": "BE"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 50.8834836,
+    "longitude": 4.3367812
+  },
+  "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJceTXosnDw0cReK7QrMsOhcA",
+  "image": "assets/casa-grande-logo.png"
+}
+</script>
+</head>
+<body>
+<div class="draft">Maquette proposée à la Pizzeria Casa Grande, non publiée</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Pizzeria Casa Grande, retour en haut">
+      <svg class="brand-mark" viewBox="0 0 530 470" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
+        <g class="slice">
+          <path d="M265 22 L470 300 Q265 390 62 300 Z"/>
+          <g fill="currentColor" stroke="none"><rect x="203" y="182" width="42" height="44" rx="3"/><rect x="273" y="182" width="42" height="44" rx="3"/><rect x="203" y="248" width="42" height="44" rx="3"/><rect x="273" y="248" width="42" height="44" rx="3"/></g>
+        </g>
+        <path d="M22 372 Q265 474 508 372"/>
+      </svg>
+      <span class="brand-name"><small>Pizzeria</small><b>Casa Grande</b></span>
+    </a>
+    <nav class="links" aria-label="Principal">
+      <a href="#pizzas">Pizzas</a>
+      <a href="#horaires">Horaires</a>
+      <a href="#commander">Commander</a>
+      <a class="btn btn-basil" href="tel:+3223053469" style="padding:10px 18px;font-size:16px">02 305 34 69</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="titre">
+  <h1 id="titre" class="sr-only">Pizzeria Casa Grande, Jette</h1>
+  <div class="stage">
+    <div class="ring" aria-hidden="true">
+      <svg viewBox="0 0 200 200">
+        <defs><path id="circ" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs>
+        <text font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="17" fill="#FFF6E8" letter-spacing="3">
+          <textPath href="#circ" textLength="500" lengthAdjust="spacing">CUITE AU FEU DE BOIS · PIZZA · CUITE AU FEU DE BOIS · PIZZA ·</textPath>
+        </text>
+      </svg>
+    </div>
+    <div class="plate">
+      <img src="assets/casa-grande-logo.png" alt="Pizzeria Casa Grande" width="1738" height="949">
+    </div>
+  </div>
+  <p class="lede">Des pizzas cuites au feu de bois, sur le boulevard de Smet de Naeyer. Sur place, à emporter ou en livraison.</p>
+  <div class="cta">
+    <a class="btn btn-white" href="#pizzas">Voir les pizzas</a>
+    <a class="btn btn-basil" href="https://www.ubereats.com/be/store/casa-grande/nDr2xEf7Xhqlb_3lq1pcLw" target="_blank" rel="noopener">Commander sur Uber Eats</a>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true"><div class="track">
+  <span>Margherita · Diavola · Burrata · Carbonara · Destinée · Calzone · Parma · Quattro formaggi ·</span>
+  <span>Margherita · Diavola · Burrata · Carbonara · Destinée · Calzone · Parma · Quattro formaggi ·</span>
+</div></div>
+
+<section class="block" id="pizzas" aria-labelledby="pizzas-titre">
+  <div class="wrap">
+    <h2 id="pizzas-titre">Les pizzas</h2>
+    <p class="intro">Trente-quatre pizzas, de la margherita à la destinée aux scampis, toutes cuites au feu de bois. Les prix relevés sur Uber Eats, à confirmer avec la pizzeria.</p>
+    <div class="pizzas">
+      <div class="pizza" data-peek="1"><div class="row"><h3>Margherita</h3><span class="price">19,00 €</span></div><p>Tomate, mozzarella</p></div>
+      <div class="pizza" data-peek="3"><div class="row"><h3>Prosciutto</h3><span class="price">20,00 €</span></div><p>Tomate, mozzarella, jambon</p></div>
+      <div class="pizza" data-peek="4"><div class="row"><h3>Napoli</h3><span class="price">21,00 €</span></div><p>Tomate, mozzarella, anchois, câpres, olives</p></div>
+      <div class="pizza" data-peek="3"><div class="row"><h3>Hawaï</h3><span class="price">21,00 €</span></div><p>Tomate, mozzarella, jambon, ananas</p></div>
+      <div class="pizza" data-peek="5"><div class="row"><h3>Funghi</h3><span class="price">21,50 €</span></div><p>Tomate, mozzarella, champignons</p></div>
+      <div class="pizza" data-peek="4"><div class="row"><h3>Diavola</h3><span class="price">22,50 €</span></div><p>Tomate, mozzarella, salami piquant, gorgonzola</p></div>
+      <div class="pizza" data-peek="4"><div class="row"><h3>Tonno</h3><span class="price">23,00 €</span></div><p>Tomate, mozzarella, thon, oignons, olives, ail</p></div>
+      <div class="pizza" data-peek="3"><div class="row"><h3>Quattro stagioni</h3><span class="price">24,00 €</span></div><p>Tomate, mozzarella, jambon, champignons, poivrons, olives</p></div>
+      <div class="pizza hot" data-peek="2"><div class="row"><h3>Casa Grande</h3><span class="price">24,00 €</span></div><p>Mozzarella, tomates cerises, ail, roquette, parmesan</p></div>
+      <div class="pizza" data-peek="2"><div class="row"><h3>Buffalo</h3><span class="price">24,50 €</span></div><p>Tomate, basilic, mozzarella di bufala, tomates cerises, roquette</p></div>
+      <div class="pizza" data-peek="0"><div class="row"><h3>Quattro formaggi</h3><span class="price">25,00 €</span></div><p>Tomate, mozzarella, gorgonzola, taleggio, parmesan</p></div>
+      <div class="pizza" data-peek="2"><div class="row"><h3>Burrata</h3><span class="price">26,00 €</span></div><p>Tomate, burrata, jambon de Parme, basilic</p></div>
+      <div class="pizza" data-peek="0"><div class="row"><h3>Carbonara</h3><span class="price">26,50 €</span></div><p>Mozzarella, crème, lardons, parmesan, oignons, œuf</p></div>
+      <div class="pizza" data-peek="4"><div class="row"><h3>Destinée</h3><span class="price">27,00 €</span></div><p>Scampis, courgettes, aubergines, œuf, ail</p></div>
+      <div class="pizza" data-peek="2"><div class="row"><h3>Carpaccio</h3><span class="price">14,50 €</span></div><p>Tomate, mozzarella, carpaccio de bœuf, roquette, parmesan</p></div>
+      <div class="pizza" data-peek="0"><div class="row"><h3>Salmone</h3><span class="price">17,00 €</span></div><p>Pizza blanche, saumon, câpres, oignons rouges</p></div>
+    </div>
+    <p class="pizzas-more">Et toujours : Bolognaise, Campagnola, Romana, Pollo, Parmigiana, Del padrone, Calzone, Végétarienne, Regina, Bella, Parma, Chicken BBQ, Chèvre miel, Gustosa, Frutti di mare, Capricciosa, Vushtrria, Scampi.</p>
+  </div>
+</section>
+
+<section class="block band" aria-labelledby="pates-titre">
+  <div class="wrap">
+    <h2 id="pates-titre">Pâtes et à partager</h2>
+    <p class="intro">Les pâtes maison, et les accompagnements à partager à table.</p>
+    <div class="lists">
+      <div>
+        <h3>Pâtes</h3>
+        <ul>
+          <li><span>Spaghetti bolognaise</span><b>21,50 €</b></li>
+          <li><span>Spaghetti carbonara</span><b>22,50 €</b></li>
+          <li><span>Penne all'amatriciana</span><b>24,50 €</b></li>
+          <li><span>Penne quattro formaggi</span><b>25,50 €</b></li>
+          <li><span>Lasagne maison (bœuf et veau)</span><b>26,00 €</b></li>
+          <li><span>Cannelloni ricotta et épinards</span><b>28,50 €</b></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Pour partager</h3>
+        <ul>
+          <li><span>Pains à l'ail</span><b>10,00 €</b></li>
+          <li><span>Salade Buffalo</span><b>10,00 €</b></li>
+          <li><span>Croquettes de fromage</span><b>14,00 €</b></li>
+          <li><span>Croquettes de crevettes (3 pièces)</span><b>14,00 €</b></li>
+          <li><span>Calamars frits</span><b>14,00 €</b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block hours" id="horaires" aria-labelledby="horaires-titre">
+  <div class="wrap">
+    <div>
+      <h2 id="horaires-titre">Quand passer</h2>
+      <p class="intro">La cuisine fait une pause entre 14:30 et 17:30. Pour une commande à une heure précise, appelez-nous : on vous confirme l'heure de retrait.</p>
+    </div>
+    <div>
+      <div class="hours-table">
+        <dl>
+          <dt>Mardi au samedi</dt><dd>12:00 – 14:30 · 17:30 – 23:00</dd>
+          <dt>Dimanche</dt><dd>12:00 – 14:30 · 17:30 – 22:30</dd>
+          <dt class="closed">Lundi</dt><dd class="closed">Fermé</dd>
+        </dl>
+      </div>
+      <p class="note">Horaires relevés sur Uber Eats, à confirmer avec la pizzeria.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block order" id="commander" aria-labelledby="commander-titre">
+  <div class="wrap">
+    <div>
+      <h2 id="commander-titre" class="big">À table, à emporter, ou chez vous.</h2>
+      <a class="call" href="tel:+3223053469">02 305 34 69</a>
+    </div>
+    <div class="options">
+      <div class="option">Sur place, dans la salle</div>
+      <div class="option">À emporter : passez prendre votre commande</div>
+      <a class="option" href="https://www.ubereats.com/be/store/casa-grande/nDr2xEf7Xhqlb_3lq1pcLw" target="_blank" rel="noopener" style="display:block;color:inherit;text-decoration:none">En livraison : commander sur Uber Eats →</a>
+    </div>
+    <p style="margin:0"><a class="btn btn-basil" href="https://www.google.com/maps/search/?api=1&amp;query=Boulevard+de+Smet+de+Naeyer+462%2C+1090+Jette" target="_blank" rel="noopener">Itinéraire jusqu'à la pizzeria</a></p>
+  </div>
+</section>
+<section class="block" id="avis" aria-labelledby="avis-titre">
+  <div class="wrap">
+    <h2 id="avis-titre">Ce qu'en disent les clients</h2>
+    <p class="intro">Avis laissés sur Google, recopiés mot pour mot.</p>
+    <div class="reviews" id="reviews" role="region" aria-label="Avis clients, faire défiler horizontalement" tabindex="0">
+      <figure class="review"><span class="stars" aria-label="5 étoiles sur 5">★★★★★</span><blockquote>« C'est la 10 ou 11e fois que je mange leurs pizzas et je ne suis jamais déçue. Ce sont les meilleures pizzas que j'ai mangé en Belgique, je n'en mange plus que chez eux ! Merci au patron et pizzaïolo pour leur amabilité et leur générosité dans les plats :) »</blockquote><figcaption>Fitore J. · avis Google</figcaption></figure>
+      <figure class="review"><span class="stars" aria-label="5 étoiles sur 5">★★★★★</span><blockquote>« Waaaaw c'est ce que j'appelle une vraie pizza!! La pâte: Incroyable<br>Charcuterie: 10/10<br>Franchement une des meilleures pizzeria de Bruxelles sans aucun doute.. »</blockquote><figcaption>Aram S. · avis Google</figcaption></figure>
+      <figure class="review"><span class="stars" aria-label="5 étoiles sur 5">★★★★★</span><blockquote>« Nous avons commandés des pizza aux scampis et c’est sincèrement les meilleurs, super goûtu très généreux en scampi, je recommande »</blockquote><figcaption>Zakaria M. · avis Google</figcaption></figure>
+      <figure class="review"><span class="stars" aria-label="5 étoiles sur 5">★★★★★</span><blockquote>« On vient toujours chercher nos pizza ici ! Des vraies pizza italiennes, en plus ils sont très très gentils ! »</blockquote><figcaption>Sara R. · avis Google</figcaption></figure>
+      <figure class="review"><span class="stars" aria-label="5 étoiles sur 5">★★★★★</span><blockquote>« La meilleure pizza margherita! Vraiment délicieuse, je recommande. Cliente fidèle ici :) »</blockquote><figcaption>Mariam C. · avis Google</figcaption></figure>
+      <figure class="review"><span class="stars" aria-label="5 étoiles sur 5">★★★★★</span><blockquote>« Meilleur pizza que j’ai mangé sur bruxelles. Je recommande fortement ! »</blockquote><figcaption>Sami M. · avis Google</figcaption></figure>
+    </div>
+    <div class="reviews-bar">
+      <a class="btn btn-basil" href="https://www.google.com/maps/place/?q=place_id:ChIJceTXosnDw0cReK7QrMsOhcA" target="_blank" rel="noopener">Voir tous les avis sur Google</a>
+      <div class="reviews-nav"><button type="button" id="rv-prev" aria-label="Avis précédents">←</button><button type="button" id="rv-next" aria-label="Avis suivants">→</button></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="brand" style="color:#fff">Casa Grande</span>
+    <span>Pizzeria, boulevard de Smet de Naeyer, Jette</span>
+    <p class="credits">Photos provisoires via Wikimedia Commons : <a href="https://commons.wikimedia.org/wiki/File:Neapolitan_pizza_in_Fort_Lauderdale,_Florida.jpg">Gatorfan252525</a>, <a href="https://commons.wikimedia.org/wiki/File:Margherita_Originale.JPG">Mario56</a>, <a href="https://commons.wikimedia.org/wiki/File:Pizza_Napoletana_Contemporanea.jpg">CDibisceglia</a> (CC BY-SA) ; <a href="https://commons.wikimedia.org/wiki/File:Pizza_(17449073552).jpg">Nicola</a>, <a href="https://commons.wikimedia.org/wiki/File:Pizza_basil.jpg">jeffreyw</a> (CC BY 2.0) ; <a href="https://commons.wikimedia.org/wiki/File:Pizza_with_mushrooms_and_cheese.jpg">LEi - DESIGN</a> (CC0).</p>
+  </div>
+</footer>
+<div class="peek" id="peek" aria-hidden="true"><img alt="" id="peek-img" src="assets/img/photo-f105855606-500.jpg"></div>
+<script>
+// Aperçu photo au survol d'une pizza (souris seulement)
+(function(){
+  var touch=!matchMedia('(hover:hover) and (pointer:fine)').matches;
+  var photos=['assets/img/photo-f54313481-500.jpg','assets/img/photo-f105855606-500.jpg','assets/img/photo-f159446387-500.jpg','assets/img/photo-f29093071-500.jpg','assets/img/photo-f94945136-500.jpg','assets/img/photo-f79703781-500.jpg'];
+  photos.forEach(function(s){var i=new Image();i.src=s});
+  var peek=document.getElementById('peek'),img=document.getElementById('peek-img');
+  var x=0,y=0,tx=0,ty=0,raf=0,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function loop(){x+=(tx-x)*.18;y+=(ty-y)*.18;peek.style.left=x+'px';peek.style.top=y+'px';raf=(Math.abs(tx-x)+Math.abs(ty-y)>.5)?requestAnimationFrame(loop):0}
+  if(touch){document.querySelectorAll('.pizza[data-peek]').forEach(function(card){card.addEventListener('click',function(e){e.stopPropagation();img.src=photos[+card.dataset.peek||0];peek.classList.toggle('on',!peek.classList.contains('on')||img.dataset.c!==card.dataset.peek);img.dataset.c=card.dataset.peek;})});document.addEventListener('click',function(){peek.classList.remove('on')});addEventListener('scroll',function(){peek.classList.remove('on')},{passive:true});return;}
+  document.querySelectorAll('.pizza[data-peek]').forEach(function(card){
+    card.addEventListener('mouseenter',function(e){img.src=photos[+card.dataset.peek||0];tx=e.clientX+(e.clientX>innerWidth*.62?-170:170);ty=e.clientY;if(!x){x=tx;y=ty}peek.classList.add('on');if(!raf)raf=requestAnimationFrame(loop)});
+    card.addEventListener('mousemove',function(e){tx=e.clientX+(e.clientX>innerWidth*.62?-170:170);ty=e.clientY;if(still){x=tx;y=ty}if(!raf)raf=requestAnimationFrame(loop)});
+    card.addEventListener('mouseleave',function(){peek.classList.remove('on')});
+  });
+})();
+</script>
+<script>
+// Carrousel d'avis : défilement natif (doigt, pavé tactile) + flèches
+(function(){
+  var box=document.getElementById('reviews'),prev=document.getElementById('rv-prev'),next=document.getElementById('rv-next');
+  function step(){var c=box.querySelector('.review');return c.offsetWidth+16}
+  function sync(){prev.disabled=box.scrollLeft<4;next.disabled=box.scrollLeft+box.clientWidth>=box.scrollWidth-4}
+  prev.onclick=function(){box.scrollBy({left:-step()})};
+  next.onclick=function(){box.scrollBy({left:step()})};
+  box.addEventListener('scroll',sync,{passive:true});addEventListener('resize',sync);sync();
+})();
+</script>
+</body>
+</html>
