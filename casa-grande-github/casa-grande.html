@@ -108,9 +108,9 @@ section.band h2{color:var(--cream);text-shadow:0 2px 18px rgba(0,0,0,.18)}
 /* ---------- Horaires ---------- */
 .hours .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
 .hours-table{background:#fff;border-radius:20px;padding:32px;border:1px solid var(--line)}
-.hours-table dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:16px 24px;font-size:18px}
+.hours-table dl{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:16px 28px;font-size:18px;align-items:baseline}
 .hours-table dt{font-weight:700}
-.hours-table dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+.hours-table dd{margin:0;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .hours-table .closed dd,.hours-table .closed dt{color:var(--tomato)}
 .note{font-size:15px;color:var(--muted);margin-top:20px}
 
@@ -194,7 +194,6 @@ footer .brand{color:#fff;font-family:var(--display);font-weight:800;font-size:24
 </script>
 </head>
 <body>
-<div class="draft">Maquette proposée à la Pizzeria Casa Grande, non publiée</div>
 
 <header class="top">
   <div class="wrap">
@@ -328,7 +327,7 @@ footer .brand{color:#fff;font-family:var(--display);font-weight:800;font-size:24
     </div>
     <div class="options">
       <div class="option">Sur place, dans la salle</div>
-      <div class="option">À emporter : passez prendre votre commande</div>
+      <a class="option" href="https://www.google.com/maps/search/?api=1&amp;query=Boulevard+de+Smet+de+Naeyer+462%2C+1090+Jette" target="_blank" rel="noopener" style="display:block;color:inherit;text-decoration:none">À emporter : passez prendre votre commande →</a>
       <a class="option" href="https://www.ubereats.com/be/store/casa-grande/nDr2xEf7Xhqlb_3lq1pcLw" target="_blank" rel="noopener" style="display:block;color:inherit;text-decoration:none">En livraison : commander sur Uber Eats →</a>
     </div>
     <p style="margin:0"><a class="btn btn-basil" href="https://www.google.com/maps/search/?api=1&amp;query=Boulevard+de+Smet+de+Naeyer+462%2C+1090+Jette" target="_blank" rel="noopener">Itinéraire jusqu'à la pizzeria</a></p>
@@ -357,8 +356,7 @@ footer .brand{color:#fff;font-family:var(--display);font-weight:800;font-size:24
 <footer>
   <div class="wrap">
     <span class="brand" style="color:#fff">Casa Grande</span>
-    <span>Pizzeria, boulevard de Smet de Naeyer, Jette</span>
-    <p class="credits">Photos provisoires via Wikimedia Commons : <a href="https://commons.wikimedia.org/wiki/File:Neapolitan_pizza_in_Fort_Lauderdale,_Florida.jpg">Gatorfan252525</a>, <a href="https://commons.wikimedia.org/wiki/File:Margherita_Originale.JPG">Mario56</a>, <a href="https://commons.wikimedia.org/wiki/File:Pizza_Napoletana_Contemporanea.jpg">CDibisceglia</a> (CC BY-SA) ; <a href="https://commons.wikimedia.org/wiki/File:Pizza_(17449073552).jpg">Nicola</a>, <a href="https://commons.wikimedia.org/wiki/File:Pizza_basil.jpg">jeffreyw</a> (CC BY 2.0) ; <a href="https://commons.wikimedia.org/wiki/File:Pizza_with_mushrooms_and_cheese.jpg">LEi - DESIGN</a> (CC0).</p>
+    <span>Pizzeria, boulevard de Smet de Naeyer 462, 1090 Jette · 02 305 34 69</span>
   </div>
 </footer>
 <div class="peek" id="peek" aria-hidden="true"><img alt="" id="peek-img" src="assets/img/photo-f105855606-500.jpg"></div>
